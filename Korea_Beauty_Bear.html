@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korean Beauty - Tienda Oficial</title>
+    <style>
+        :root {
+            --color-acento: #d4a373;
+            --color-fondo: #fffafb;
+            --texto: #4a4a4a;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-fondo);
+            color: var(--texto);
+        }
+
+        /* 1. Logo Principal */
+        .logo-header {
+            width: 100%;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+        }
+
+        .logo-header img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Texto de Bienvenida */
+        .bienvenida-texto {
+            text-align: center;
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .bienvenida-texto h2 {
+            font-size: 1.8rem;
+            color: var(--color-acento);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+            font-weight: 300;
+        }
+
+        .bienvenida-texto p {
+            font-size: 1.15rem;
+            color: #777;
+            line-height: 1.8;
+            font-style: italic;
+            margin: 0;
+        }
+
+        /* Banner de Descuento */
+        .banner-descuento {
+            width: 100%;
+            max-width: 1000px;
+            margin: 20px auto 60px auto;
+            text-align: center;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .banner-descuento img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Grid de Productos e Interactividad */
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .card-link {
+            text-decoration: none; 
+            color: inherit; 
+            display: block;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card-img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover .card-img {
+            transform: scale(1.05);
+        }
+
+        .card h3 {
+            padding: 20px 0;
+            margin: 0;
+            font-weight: 400;
+            font-size: 1.2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #fff;
+            padding: 40px 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+        }
+
+        .contacto-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+            font-size: 1.1rem;
+        }
+
+        .envios {
+            font-weight: bold;
+            color: var(--color-acento);
+            border-left: 2px solid #ddd;
+            padding-left: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .bienvenida-texto h2 { font-size: 1.4rem; }
+            .envios { border-left: none; padding-left: 0; width: 100%; margin-top: 10px; }
+            .card-img { height: 280px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="logo-header">
+        <img src="Imagenes pg 1/Logo1.jpeg" alt="Logo Korean Beauty">
+    </div>
+
+    <div class="container">
+        
+        <div class="bienvenida-texto">
+            <h2>Bienvenidos a Korean Beauty</h2>
+            <p>Descubre el secreto de una piel radiante con lo mejor de la cosmética coreana directamente en México.</p>
+        </div>
+
+        <div class="banner-descuento">
+            <img src="Imagenes pg 1/descuento1.jpeg" alt="Descuento 15%">
+        </div>
+
+        <div class="grid-productos">
+            
+            <a href="maquillaje.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/maquillaje1.jpeg" alt="Maquillaje" class="card-img">
+                    <h3>Maquillaje</h3>
+                </div>
+            </a>
+            
+            <a href="facial.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/cuidado facial1.jpeg" alt="Cuidado Facial" class="card-img">
+                    <h3>Cuidado Facial</h3>
+                </div>
+            </a>
+
+            <a href="corporal.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/cuidado corporal1.jpeg" alt="Cuidado Corporal" class="card-img">
+                    <h3>Cuidado Corporal</h3>
+                </div>
+            </a>
+            
+            <a href="cabello.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/cabello1.jpeg" alt="Cabello" class="card-img">
+                    <h3>Cabello</h3>
+                </div>
+            </a>
+
+            <a href="fragancia.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/fragancia1.jpeg" alt="Fragancias" class="card-img">
+                    <h3>Fragancias</h3>
+                </div>
+            </a>
+
+            <a href="accesorios.html" class="card-link">
+                <div class="card">
+                    <img src="Imagenes pg 1/accesorios1.jpeg" alt="Accesorios" class="card-img">
+                    <h3>Accesorios y Herramientas</h3>
+                </div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="contacto-info">
+            <span><strong>Whatsapp:</strong> 961 - 405 - 0911</span>
+            <span><strong>Instagram:</strong> Korean_Beauty_Shop</span>
+            <span class="envios">(Entregas a todo México)</span>
+        </div>
+    </footer>
+
+</body>
+</html>
